@@ -485,6 +485,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 - <img src="https://www.mercadolibre.com.ar/favicon.ico" height="14" alt="MercadoLibre Logo" /> [Mercado Libre](https://mcp.mercadolibre.com/) - Mercado Libre's official MCP server, offering tools to interact with our marketplace, simplifying tasks and product integration.
 - <img src="https://shopsavvy.com/favicon.ico" height="14" alt="ShopSavvy Logo" /> **[ShopSavvy](https://github.com/shopsavvy/shopsavvy-mcp-server)**<sup><sup>⭐</sup></sup> - Complete product and pricing data solution for AI assistants. Search for products by barcode/ASIN/URL, access detailed product metadata, access comprehensive pricing data from thousands of retailers, view and track price history, and more. Published as `@shopsavvy/mcp-server`.
+- [Brazil Trade Intel](https://github.com/jimmer-code/brazil-trade-intel) - Zero-dependency Brazil cross-border landed-cost, 2026 Remessa Conforme (Lei 15.502), 27-state ICMS *por dentro* & DIFAL, marketplace fee-cliff (Shopee BR, Mercado Livre, TikTok Shop BR, Amazon BR), BCB FX, Comex Stat, and ANVISA compliance MCP server (live Streamable HTTP endpoint at `https://br.acity.me/mcp`).
 
 <br />
 
